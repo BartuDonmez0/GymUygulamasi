@@ -79,3 +79,12 @@ GymUygulamasi/
 - Chat sistemi, üyelerin AI ile iletişim kurmasını sağlar
 - Tüm chat mesajları veritabanında saklanır
 - Admin panelinden tüm mesajlar görüntülenebilir
+
+## Gizli ayarlar
+
+Veritabanı parolası ve Gemini API anahtarı depoda tutulmaz. Uygulamayı çalıştırmadan önce ortam değişkeni olarak ver:
+
+```bash
+export ConnectionStrings__DefaultConnection="Host=localhost;Port=5432;Database=GymApp;Username=postgres;Password=PAROLAN"
+export Gemini__ApiKey="ANAHTARIN"
+```
